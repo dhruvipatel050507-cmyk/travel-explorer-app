@@ -274,23 +274,26 @@ screenshots/
 └── my_trips_screen.png
 ```
 
-Once the images are added, you can display them here:
 
-### Explore Screen
+## 📸 Application Screenshots
 
-![Explore Screen](screenshots/explore_screen.png)
+### 🏠 Home Screen
+![Home Screen](screenshots/home_screen.png)
 
-### Destinations Screen
-
+### 🌍 Destinations Screen
 ![Destinations Screen](screenshots/destinations_screen.png)
 
-### Packages Screen
+### 🏨 Hotels Screen
+![Hotels Screen](screenshots/hotels_screen.png)
 
+### 🎁 Offers Screen
+![Offers Screen](screenshots/offers_screen.png)
+
+### ✈️ Packages Screen
 ![Packages Screen](screenshots/packages_screen.png)
 
-### My Trips Screen
-
-![My Trips Screen](screenshots/my_trips_screen.png)
+### ❤️ Wishlist Screen
+![Wishlist Screen](screenshots/wishlist_screen.png)
 
 ---
 
